@@ -9,7 +9,12 @@ signed once per platform.
 
 | EIP | Title | Status |
 | --- | --- | --- |
-| [EIP-1](eip-0001.md) | eCash Connect: a scan-to-connect wallet identity protocol | Draft |
+| [EIP-1337](eip-1337.md) | eCash Connect: a scan-to-connect wallet identity protocol | Draft |
+
+**Numbering.** 1337 is the placeholder for a proposal awaiting number
+assignment by the EIP editors (the BIP process convention for unnumbered
+proposals). **EIP-1 is reserved** for the future EIP process document
+("EIP Purpose and Guidelines").
 
 ## Live resources
 
@@ -30,4 +35,4 @@ This is a draft. Rip it apart.
 
 ## License
 
-BSD-2-Clause — see [EIP-1](eip-0001.md#copyright).
+BSD-2-Clause — see [EIP-1337](eip-1337.md#copyright).
