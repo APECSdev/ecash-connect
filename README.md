@@ -18,7 +18,8 @@ proposals). **EIP-1 is reserved** for the future EIP process document
 
 ## Live resources
 
-- **Rendered specification:** <https://sidecoin.app/ecash-connect>
+- **This repository (EIP-1337) is the canonical full specification.**
+- **Non-technical overview:** <https://sidecoin.app/ecash-connect>
 - **Testbed (offer QR + polling):** <https://sidecoin.app/connect>
 - **Reference implementations:**
   - Wallet-side module: [`packages/shared/src/connect/`][sidecoin] in the
