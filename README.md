@@ -24,14 +24,14 @@ proposals). **EIP-1 is reserved** for the future EIP process document
   - Wallet-side module: [`packages/shared/src/connect/`][sidecoin] in the
     sidecoin monorepo (offer grammar, §5 signing, response URL, Android
     `ecashconnect://` deep links)
-  - Platform-side worker: [sidechain-arena][arena] (verifier, KV sessions,
-    D1 profiles) — live at <https://sidechain.fun>
+  - Platform-side worker: [sidechain.fun](https://sidechain.fun) —
+    verifier, KV sessions, D1 profiles (implementation repo is private;
+    the live deployment is the reference)
 
 Discussion: [open an issue](https://github.com/APECSdev/ecash-connect/issues).
 This is a draft. Rip it apart.
 
 [sidecoin]: https://github.com/APECSdev/sidecoin
-[arena]: https://github.com/apecsdev/sidechain-arena
 
 ## License
 
